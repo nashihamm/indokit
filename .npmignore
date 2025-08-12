@@ -1,0 +1,24 @@
+# Source files
+src/
+tests/
+coverage/
+
+# Config files
+jest.config.js
+rollup.config.js
+tsconfig.json
+.gitignore
+
+# Development files
+node_modules/
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Test files
+*.test.ts
+*.spec.ts
+
+# Build artifacts (keep only dist/)
+*.tsbuildinfo
