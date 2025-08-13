@@ -1,6 +1,6 @@
 {
     "name": "indokit",
-    "version": "1.0.1",
+    "version": "1.0.0",
     "description": "Utility TypeScript untuk format & validasi data Indonesia (Rupiah, NIK, phone, slug, dsb.)",
     "main": "dist/index.cjs",
     "module": "dist/index.esm.js",
